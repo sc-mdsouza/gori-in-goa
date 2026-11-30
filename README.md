@@ -60,6 +60,8 @@ Each event is one block in the `events` list:
 - `date` is `YYYY-MM-DD`. `time` is 24-hour, or `""` for all day.
 - `cat` picks the colour: `travel`, `family`, `wedding`, `beach`, `sunset`, `trip`, `celebration`, `free`.
 - Remove `draft: true` once the details are real — that's what shows the "details to confirm" pill.
+- `highlight: true` puts the event in the "next few things" block on the home page, instead of it just being the next thing chronologically.
+- `link: { text: "What kuswar is", url: "https://…" }` adds a small link under the note.
 
 The calendar, the "up next" list on the home page, and the `.ics` export all read from this one list.
 

@@ -25,6 +25,8 @@
         (evt.place ? '<p class="evt__meta">📍 ' + U().esc(evt.place) +
           " · " + (CAT_LABEL[evt.cat] || evt.cat) + "</p>" : "") +
         (evt.note ? '<p class="evt__note">' + U().esc(evt.note) + "</p>" : "") +
+        (evt.link ? '<p class="evt__link"><a href="' + U().esc(evt.link.url) + '" target="_blank" rel="noopener">' +
+          U().esc(evt.link.text) + " \u2197</a></p>" : "") +
         (evt.draft ? '<p style="margin:.4rem 0 0"><span class="pill pill--draft">details to confirm</span></p>' : "") +
       "</div></article></li>";
   };

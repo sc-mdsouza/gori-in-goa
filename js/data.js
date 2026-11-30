@@ -42,7 +42,7 @@ window.GORI = {
      travel | family | wedding | beach | sunset | trip | celebration | free
      --------------------------------------------------------------------- */
   events: [
-    { date: "2026-12-18", time: "07:00", title: "You land", cat: "travel",
+    { date: "2026-12-18", time: "07:00", title: "You land", highlight: true, cat: "travel",
       place: "Dabolim Airport (GOI)", note: "I'll be the one holding a sign and pretending I'm not nervous." },
 
     { date: "2026-12-18", time: "12:30", title: "First lunch at home", cat: "family",
@@ -54,13 +54,18 @@ window.GORI = {
     { date: "2026-12-20", time: "10:00", title: "Benaulim beach day", cat: "beach",
       place: "Benaulim", note: "First proper swim. Then lunch at Joecon's." },
 
+    { date: "2026-12-21", time: "10:00", title: "Kuswar Day", cat: "family",
+      highlight: true, place: "Home kitchen",
+      note: "We're making the Christmas sweets together — kulkuls, doce, neuris, the lot. Wear something you don't mind flouring.",
+      link: { text: "What kuswar is", url: "https://thefoodeaters.com/goan-christmas-sweets-kuswar/" } },
+
     { date: "2026-12-21", time: "19:30", title: "Family dinner", cat: "family",
       place: "Home", note: "Everyone comes over. This is the big one — bring your appetite and your patience." },
 
     { date: "2026-12-23", time: "16:00", title: "Christmas baking with Mum", cat: "family",
       place: "Home kitchen", note: "You will be given a job. It will be stirring." },
 
-    { date: "2026-12-24", time: "20:00", title: "Christmas Ball", cat: "celebration", draft: true,
+    { date: "2026-12-24", time: "20:00", title: "Christmas Ball", highlight: true, cat: "celebration", draft: true,
       place: "[venue]", note: "The dressy one. Something you can dance in." },
 
     { date: "2026-12-25", time: "11:00", title: "Melroy & Maria — Roce", cat: "wedding", draft: true,
@@ -69,7 +74,7 @@ window.GORI = {
     { date: "2026-12-25", time: "19:00", title: "Christmas dinner at home", cat: "family",
       place: "Home", note: "Sorpotel, sannas, bebinca. Dress up a little." },
 
-    { date: "2026-12-26", time: "17:00", title: "Melroy & Maria — Wedding", cat: "wedding", draft: true,
+    { date: "2026-12-26", time: "17:00", title: "Melroy & Maria — Wedding", highlight: true, cat: "wedding", draft: true,
       place: "[venue]", note: "The big one. We leave early, it will start late, we stay till the end." },
 
     { date: "2026-12-27", time: "08:00", title: "North Goa day trip", cat: "trip",
@@ -81,7 +86,7 @@ window.GORI = {
     { date: "2026-12-29", time: "17:00", title: "Sunset at Cabo de Rama", cat: "sunset",
       place: "Cabo de Rama Fort", note: "On the way home from Canacona. Cliffs, sea on both sides." },
 
-    { date: "2026-12-31", time: "20:00", title: "New Year Ball", cat: "celebration", draft: true,
+    { date: "2026-12-31", time: "20:00", title: "New Year Ball", highlight: true, cat: "celebration", draft: true,
       place: "[venue]", note: "The other dressy one. Pace yourself." },
 
     { date: "2027-01-02", time: "17:30", title: "Last beach sunset", cat: "beach",

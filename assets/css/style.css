@@ -725,6 +725,15 @@ p { margin: 0 0 1rem; text-wrap: pretty; }
 .evt__title { font-family: var(--font-display); font-size: 1.06rem; letter-spacing: -.01em; line-height: 1.2; margin: 0 0 .12rem; }
 .evt__meta { font-size: .78rem; color: var(--ink-soft); margin: 0; }
 .evt__note { font-size: .82rem; color: var(--ink-soft); margin: .35rem 0 0; }
+.evt__link { margin: .45rem 0 0; font-size: .8rem; }
+.evt__link a {
+  color: var(--blue-ink);
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 1.5px solid rgba(46,100,132,.3);
+  padding-bottom: 1px;
+}
+.evt__link a:hover { border-bottom-color: var(--blue-ink); }
 .evt__date { font-size: .66rem; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-faint); font-weight: 800; }
 
 /* ---------------------------------------------------------------- map */

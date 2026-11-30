@@ -75,12 +75,23 @@
     var today = U.todayISO();
     var all = window.sortEvents(D.events);
     var ahead = all.filter(function (e) { return e.date >= today; });
-    var pick = (ahead.length ? ahead : all).slice(0, 3);
+    if (!ahead.length) ahead = all;
+
+    // highlights first, then fill up with the next things in the calendar
+    var pick = ahead.filter(function (e) { return e.highlight; }).slice(0, 3);
+    if (pick.length < 3) {
+      ahead.forEach(function (e) {
+        if (pick.length < 3 && pick.indexOf(e) === -1) pick.push(e);
+      });
+    }
+    pick.sort(function (a, b) {
+      return (a.date + (a.time || "00:00")).localeCompare(b.date + (b.time || "00:00"));
+    });
 
     if (!pick.length) {
       list.innerHTML = '<li class="empty">Nothing on the calendar yet.</li>';
     } else {
-      pick.forEach(function (e, i) {
+      pick.forEach(function (e) {
         list.insertAdjacentHTML("beforeend", window.eventCard(e, { showDate: true }));
       });
     }
