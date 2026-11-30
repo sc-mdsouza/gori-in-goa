@@ -155,62 +155,10 @@
   });
 
   /* ------------------------------------------------------------ .ics */
-  function pad2(n) { return String(n).padStart(2, "0"); }
-
-  function toUTCStamp(dateStr, timeStr) {
-    var p = dateStr.split("-").map(Number);
-    var t = (timeStr || "09:00").split(":").map(Number);
-    // treat the trip's times as Asia/Kolkata (+05:30)
-    var ms = Date.UTC(p[0], p[1] - 1, p[2], t[0], t[1]) - (5.5 * 3600 * 1000);
-    var d = new Date(ms);
-    return d.getUTCFullYear() + pad2(d.getUTCMonth() + 1) + pad2(d.getUTCDate()) +
-      "T" + pad2(d.getUTCHours()) + pad2(d.getUTCMinutes()) + "00Z";
-  }
-
-  function icsEscape(s) {
-    return String(s || "").replace(/([,;\\])/g, "\\$1").replace(/\n/g, "\\n");
-  }
-
-  function buildICS(list) {
-    var lines = [
-      "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Gori in Goa//EN", "CALSCALE:GREGORIAN",
-    ];
-    list.forEach(function (e, i) {
-      var start = toUTCStamp(e.date, e.time || "09:00");
-      var endDate = e.date;
-      if (e.time) {
-        var p = e.date.split("-").map(Number);
-        var t = e.time.split(":").map(Number);
-        var dt = new Date(Date.UTC(p[0], p[1] - 1, p[2], t[0] + 2, t[1]));
-        endDate = dt.getUTCFullYear() + "-" + pad2(dt.getUTCMonth() + 1) + "-" + pad2(dt.getUTCDate());
-      }
-      var end = toUTCStamp(endDate, e.time || "11:00");
-      lines.push(
-        "BEGIN:VEVENT",
-        "UID:gori-" + e.date.replace(/-/g, "") + "-" + i + "@goriingoa",
-        "DTSTAMP:" + toUTCStamp(e.date, e.time || "09:00"),
-        "DTSTART:" + start,
-        "DTEND:" + end,
-        "SUMMARY:" + icsEscape(e.title),
-        "LOCATION:" + icsEscape(e.place || ""),
-        "DESCRIPTION:" + icsEscape(e.note || ""),
-        "END:VEVENT"
-      );
-    });
-    lines.push("END:VCALENDAR");
-    return lines.join("\r\n");
-  }
-
   document.getElementById("cal-ics").addEventListener("click", function () {
-    var blob = new Blob([buildICS(events)], { type: "text/calendar;charset=utf-8" });
-    var url = URL.createObjectURL(blob);
-    var a = document.createElement("a");
-    a.href = url;
-    a.download = "gori-in-goa.ics";
-    document.body.appendChild(a);
-    a.click();
-    setTimeout(function () { URL.revokeObjectURL(url); a.remove(); }, 1000);
+    window.downloadICS("gori-in-goa.ics", events);
   });
+
 
   renderGrid();
   renderAgenda(null);

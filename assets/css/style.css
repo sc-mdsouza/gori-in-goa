@@ -726,6 +726,24 @@ p { margin: 0 0 1rem; text-wrap: pretty; }
 .evt__meta { font-size: .78rem; color: var(--ink-soft); margin: 0; }
 .evt__note { font-size: .82rem; color: var(--ink-soft); margin: .35rem 0 0; }
 .evt__link { margin: .45rem 0 0; font-size: .8rem; }
+.evt__foot { margin: .6rem 0 0; }
+.evt__add {
+  display: inline-flex;
+  align-items: center;
+  gap: .3rem;
+  border: 0;
+  background: var(--blue-soft);
+  color: var(--blue-ink);
+  border-radius: var(--pill);
+  padding: .3rem .68rem;
+  font-size: .71rem;
+  font-weight: 800;
+  letter-spacing: .02em;
+  cursor: pointer;
+  transition: background .15s var(--ease), color .15s var(--ease);
+}
+.evt__add:hover { background: var(--blue); color: var(--ink); }
+.evt__add:disabled { background: var(--gold); color: var(--ink); cursor: default; }
 .evt__link a {
   color: var(--blue-ink);
   font-weight: 700;

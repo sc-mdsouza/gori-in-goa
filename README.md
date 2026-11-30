@@ -63,6 +63,8 @@ Each event is one block in the `events` list:
 - `highlight: true` puts the event in the "next few things" block on the home page, instead of it just being the next thing chronologically.
 - `link: { text: "What kuswar is", url: "https://…" }` adds a small link under the note.
 
+Every event card also gets an **Add to calendar** button, which downloads a one-event `.ics`. That's how the family adds just the bits they're coming to.
+
 The calendar, the "up next" list on the home page, and the `.ics` export all read from this one list.
 
 ### 3. Places on the map

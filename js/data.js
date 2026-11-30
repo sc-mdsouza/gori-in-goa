@@ -42,28 +42,43 @@ window.GORI = {
      travel | family | wedding | beach | sunset | trip | celebration | free
      --------------------------------------------------------------------- */
   events: [
+    { date: "2026-12-17", time: "", title: "Jim & Sylvia arrive", cat: "travel",
+      place: "Dabolim Airport (GOI)", note: "A day before you. The house gets loud from here on." },
+
     { date: "2026-12-18", time: "07:00", title: "You land", highlight: true, cat: "travel",
       place: "Dabolim Airport (GOI)", note: "I'll be the one holding a sign and pretending I'm not nervous." },
 
     { date: "2026-12-18", time: "12:30", title: "First lunch at home", cat: "family",
       place: "Home", note: "Nothing ambitious. Rice, fish curry, and a nap with the fan on." },
 
-    { date: "2026-12-19", time: "", title: "Nothing. On purpose.", cat: "free",
-      place: "Home", note: "Jet lag is real. Do not book anything before noon." },
+    { date: "2026-12-18", time: "16:00", title: "Serendipity: Hakchang Polang", cat: "trip",
+      place: "Panjim Market", note: "Contemporary dance about bodies and the things they carry — part of the Serendipity Arts Festival. Free. Runs 18–20 Dec, 4–5pm." },
 
-    { date: "2026-12-20", time: "10:00", title: "Benaulim beach day", cat: "beach",
-      place: "Benaulim", note: "First proper swim. Then lunch at Joecon's." },
+    { date: "2026-12-18", time: "19:00", title: "Head massage at Ocean Spa", cat: "trip",
+      place: "Ocean Spa", note: "For the jetlag. Book it before you land, or you'll fall asleep in the lobby." },
 
-    { date: "2026-12-21", time: "10:00", title: "Kuswar Day", cat: "family",
-      highlight: true, place: "Home kitchen",
+    { date: "2026-12-19", time: "13:00", title: "Lunch: Petisco or Ritz Classic", cat: "family",
+      place: "Petisco (Top 50) or Ritz Classic", note: "The new-list pick, or the fish thali that starts a trip properly. Decide on the day." },
+
+    { date: "2026-12-19", time: "17:00", title: "Serendipity: Lènggèr Dance", cat: "trip",
+      place: "Art Park, Panjim", note: "Central Javanese dance and bamboo gamelan, at the festival. Free. Runs 19–20 Dec, 5–5:45pm." },
+
+    { date: "2026-12-19", time: "20:30", title: "Dinner & drinks", cat: "trip",
+      place: "For The Record or Antonio's @ 31", note: "Vinyl bar or the other one — we'll see how the day goes." },
+
+    { date: "2026-12-20", time: "10:00", title: "Kuswar Day", highlight: true, cat: "family",
+      place: "Home kitchen",
       note: "We're making the Christmas sweets together — kulkuls, doce, neuris, the lot. Wear something you don't mind flouring.",
       link: { text: "What kuswar is", url: "https://thefoodeaters.com/goan-christmas-sweets-kuswar/" } },
 
     { date: "2026-12-21", time: "19:30", title: "Family dinner", cat: "family",
       place: "Home", note: "Everyone comes over. This is the big one — bring your appetite and your patience." },
 
-    { date: "2026-12-23", time: "16:00", title: "Christmas baking with Mum", cat: "family",
-      place: "Home kitchen", note: "You will be given a job. It will be stirring." },
+    { date: "2026-12-22", time: "10:00", title: "Benaulim beach day", cat: "beach",
+      place: "Benaulim", note: "First proper swim. Then lunch at Joecon's." },
+
+    { date: "2026-12-23", time: "10:00", title: "Kuswar Distribution Day", cat: "family",
+      place: "Around the neighbourhood", note: "We take the sweets round to friends and neighbours. You'll carry a box and be fed at every stop." },
 
     { date: "2026-12-24", time: "20:00", title: "Christmas Ball", highlight: true, cat: "celebration", draft: true,
       place: "[venue]", note: "The dressy one. Something you can dance in." },
