@@ -60,6 +60,9 @@ window.GORI = {
     { date: "2026-12-19", time: "13:00", title: "Lunch: Petisco or Ritz Classic", cat: "family",
       place: "Petisco (Top 50) or Ritz Classic", note: "The new-list pick, or the fish thali that starts a trip properly. Decide on the day." },
 
+    { date: "2026-12-19", time: "16:00", title: "Serendipity: Hakchang Polang (again)", cat: "trip",
+      place: "Panjim Market", note: "Same piece, second showing — 4–5pm. It runs daily to the 20th, so take whichever day suits. This one sits right before Lènggèr." },
+
     { date: "2026-12-19", time: "17:00", title: "Serendipity: Lènggèr Dance", cat: "trip",
       place: "Art Park, Panjim", note: "Central Javanese dance and bamboo gamelan, at the festival. Free. Runs 19–20 Dec, 5–5:45pm." },
 
