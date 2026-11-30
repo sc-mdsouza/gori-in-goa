@@ -51,17 +51,14 @@ window.GORI = {
     { date: "2026-12-18", time: "12:30", title: "First lunch at home", cat: "family",
       place: "Home", note: "Nothing ambitious. Rice, fish curry, and a nap with the fan on." },
 
-    { date: "2026-12-18", time: "16:00", title: "Serendipity: Hakchang Polang", cat: "trip",
-      place: "Panjim Market", note: "Contemporary dance about bodies and the things they carry — part of the Serendipity Arts Festival. Free. Runs 18–20 Dec, 4–5pm." },
-
     { date: "2026-12-18", time: "19:00", title: "Head massage at Ocean Spa", cat: "trip",
       place: "Ocean Spa", note: "For the jetlag. Book it before you land, or you'll fall asleep in the lobby." },
 
     { date: "2026-12-19", time: "13:00", title: "Lunch: Petisco or Ritz Classic", cat: "family",
       place: "Petisco (Top 50) or Ritz Classic", note: "The new-list pick, or the fish thali that starts a trip properly. Decide on the day." },
 
-    { date: "2026-12-19", time: "16:00", title: "Serendipity: Hakchang Polang (again)", cat: "trip",
-      place: "Panjim Market", note: "Same piece, second showing — 4–5pm. It runs daily to the 20th, so take whichever day suits. This one sits right before Lènggèr." },
+    { date: "2026-12-19", time: "16:00", title: "Serendipity: Hakchang Polang", cat: "trip",
+      place: "Panjim Market", note: "Contemporary dance about bodies and the things they carry — part of the Serendipity Arts Festival. Free, 4–5pm, straight into Lènggèr after." },
 
     { date: "2026-12-19", time: "17:00", title: "Serendipity: Lènggèr Dance", cat: "trip",
       place: "Art Park, Panjim", note: "Central Javanese dance and bamboo gamelan, at the festival. Free. Runs 19–20 Dec, 5–5:45pm." },
