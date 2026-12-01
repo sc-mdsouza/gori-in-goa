@@ -28,7 +28,7 @@ window.GORI = {
     arrivalPlaceholder: false,     // real date: 18 Dec, landing 7am
     airport: "Dabolim (GOI)",
     base: "South Goa",
-    homeVillage: "Colva side",     // shows on the home card and the map
+    homeVillage: "Seraulim",     // shows on the home card and the map
   },
 
   /* ---------------------------------------------------------------------
