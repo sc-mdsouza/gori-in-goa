@@ -24,7 +24,7 @@ window.GORI = {
      --------------------------------------------------------------------- */
   trip: {
     arrivalISO: "2026-12-18T07:00:00+05:30",
-    departureISO: "2027-01-04T21:00:00+05:30",
+    departureISO: "2027-01-06T21:00:00+05:30",
     arrivalPlaceholder: false,     // real date: 18 Dec, landing 7am
     airport: "Dabolim (GOI)",
     base: "South Goa",
@@ -107,7 +107,7 @@ window.GORI = {
     { date: "2027-01-02", time: "17:30", title: "Last beach sunset", cat: "beach",
       place: "Colva or Mobor", note: "The one where we get quiet." },
 
-    { date: "2027-01-04", time: "21:00", title: "Fly home", cat: "travel",
+    { date: "2027-01-06", time: "21:00", title: "Fly home", cat: "travel",
       place: "Dabolim Airport (GOI)", note: "We don't talk about this one yet." },
   ],
 

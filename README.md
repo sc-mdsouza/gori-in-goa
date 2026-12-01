@@ -39,7 +39,7 @@ At the top of `js/data.js`:
 ```js
 trip: {
   arrivalISO: "2026-12-18T07:00:00+05:30",
-  departureISO: "2027-01-04T21:00:00+05:30",
+  departureISO: "2027-01-06T21:00:00+05:30",
   arrivalPlaceholder: false,  // true brings back the "flight not booked" note
   ...
 }
@@ -133,7 +133,7 @@ To swap it, replace that file with another landscape shot — or send it to me a
 
 Be honest with yourself about these before you send it:
 
-- **Departure date** — I kept 4 Jan. Her landing (18 Dec, 7am) is real.
+- **Departure date** — 6 Jan is set. Her landing (18 Dec, 7am) is real too.
 - **Wedding + ball details** — Melroy & Maria's Roce (25 Dec), the wedding (26 Dec), the Christmas Ball (24 Dec) and the New Year Ball (31 Dec) are in, but the venues and times are still `[venue]` and marked as draft.
 - **Desserts and cocktails** — the Margao sweet shops and the two cocktail entries are still prompts marked *to confirm*. The café picks are yours now, but they have no descriptions yet.
 - **Places** — the restaurant/sunset/drive/gaddo list is a sensible first draft from well-known South Goa spots, but it should be *your* list. Delete anything you wouldn't actually take her to.

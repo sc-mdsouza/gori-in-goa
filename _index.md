@@ -10,7 +10,7 @@ updated: 2026-11-22
 
 # gori in goa
 
-An offline-first orientation site for one visitor — her first trip to Goa, 18 Dec 2026 to 4 Jan 2027.
+An offline-first orientation site for one visitor — her first trip to Goa, 18 Dec 2026 to 6 Jan 2027.
 
 Back to [[wiki/personal/projects/_index|Projects]] · Retro when done: [[wiki/personal/library/templates/project-retro|Retro]]
 
